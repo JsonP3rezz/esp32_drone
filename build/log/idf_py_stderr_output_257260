@@ -1,0 +1,6 @@
+Command: ninja all
+CMake Error at CMakeLists.txt:9:
+  Parse error.  Expected "(", got identifier with text "esp_driver_gpio".
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

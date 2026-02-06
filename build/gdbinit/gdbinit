@@ -1,0 +1,2 @@
+source /home/vervain/esp/hello_world/build/gdbinit/symbols
+source /home/vervain/esp/hello_world/build/gdbinit/connect
